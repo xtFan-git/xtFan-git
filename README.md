@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Xiaotian Fan 👋
 
-<!--
-**xtFan-git/xtFan-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Control Engineering at **Zhejiang University**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Humanoid whole-body control and motion generation
+- Reinforcement learning and imitation learning
+- Multimodal perception and contact-rich manipulation
+- Sim-to-real transfer
+
+---
+
+## Current Focus
+
+I'm interested in how robots learn from human motion and use sensory feedback to adapt their movements when interacting with their environment.
+
+---
+
+## Contact
+
+[Email](mailto:19858111415@163.com)
