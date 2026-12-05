@@ -21,4 +21,4 @@ I'm interested in how robots learn from human motion and use sensory feedback to
 
 ## Contact
 
-[Email](mailto:19858111415@163.com)
+- Email · [xtfan@zju.edu.cn](mailto:xtfan@zju.edu.cn) / [19858111415@163.com](mailto:19858111415@163.com)
